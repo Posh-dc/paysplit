@@ -1,18 +1,14 @@
-PaySplit Technology Stack and Tool Selection
-
-The following tools and technologies were selected to support PaySplit’s development, testing, deployment, and maintenance. Each was chosen based on its suitability for the platform’s functional requirements, integration capabilities, and development workflow.
+PaySplit Tool Choices
 
 Tool / Technology | Purpose and Justification
-JavaScript, JSX, CSS, and React | React was used to build reusable interface components, allowing employee and administrator dashboards to share forms, controls, and interface elements. JavaScript and JSX support application logic, while CSS provides responsive layouts for desktop and mobile devices.
-Vite, Node.js, and npm | Vite provides a fast frontend development server and generates optimized static production builds for deployment on Vercel. Node.js supports the development environment, while npm manages project dependencies using the lockfile.
-Python 3.12 and FastAPI | Python was selected to implement PaySplit’s backend logic, including salary splitting and ledger operations. FastAPI provides request validation, API endpoint management, and automatically generated interactive documentation for development and testing.
-SQLAlchemy, psycopg, and Alembic | SQLAlchemy and psycopg manage database interactions and PostgreSQL transactions. Alembic provides database schema versioning and migration management, ensuring consistent database structures across development and deployment environments.
-Supabase PostgreSQL, Auth, and Gmail SMTP | Supabase PostgreSQL provides persistent data storage and transactional support for financial records. Supabase Auth manages user authentication and email verification codes, while Gmail SMTP handles the delivery of authentication emails.
-Flutterwave Test Mode | Flutterwave's test environment enables the simulation and testing of NGN bank-transfer checkout flows and salary collection payments. Beneficiary payouts are simulated within PaySplit's internal ledger rather than processed as live transfers.
-Dojah Sandbox | Dojah's sandbox environment provides access to its EasyOnboard widget and webhook integration for testing Nigerian identity verification and liveness-check workflows using sandbox fixtures.
-Git and GitHub | Git provides version control, enabling changes to be tracked and reviewed throughout development. GitHub hosts the project repository and serves as the shared source-code repository for automated deployment through Render and Vercel.
-Render and Vercel | Render hosts the Python FastAPI backend and exposes the API and webhook endpoints. Vercel hosts the static frontend, providing production delivery and support for direct navigation to individual application screens.
-Figma and Chromium | Figma was used as the visual design reference during interface development. Chromium supported browser-based testing, allowing desktop and mobile layouts, visual consistency, and user interaction flows to be evaluated.
-pytest and Node.js Test Runner | pytest was used to test backend API endpoints, salary-splitting logic, and ledger operations against disposable PostgreSQL databases and provider fixtures. Node.js's built-in test runner was used to test frontend logic without introducing an additional testing framework.
-
-Overall, this technology stack provides PaySplit with a structured development environment, a modular frontend and backend architecture, reliable database management, and integrations for payment processing and identity verification. It also supports automated deployment, responsive interface testing, and independent testing of critical application functions.
+JavaScript, JSX, CSS, and React | Used to develop the frontend interface. React enables reusable components across employee and administrator screens, while CSS provides responsive desktop and mobile layouts.
+Vite, Node.js, and npm | Vite provides a fast development server and builds optimized static files for Vercel. Node.js supports the development environment, while npm manages project dependencies.
+Python 3.12 and FastAPI | Used to develop the backend logic, including salary splitting and ledger operations. FastAPI handles request validation, API endpoints, and interactive API documentation.
+SQLAlchemy, psycopg, and Alembic | SQLAlchemy and psycopg manage PostgreSQL queries and transactions, while Alembic handles database schema versioning and migrations.
+Supabase PostgreSQL, Auth, and Gmail SMTP | PostgreSQL provides persistent data storage and transactional support. Supabase Auth manages user accounts and email verification, while Gmail SMTP delivers authentication codes.
+Flutterwave Test Mode | Used to test NGN bank-transfer checkout and salary collection flows. Beneficiary payouts are simulated within PaySplit's internal ledger.
+Dojah Sandbox | Provides the EasyOnboard widget and webhook for testing Nigerian identity verification and liveness checks using sandbox fixtures.
+Git and GitHub | Git provides version control and change tracking, while GitHub hosts the project repository and supports deployment integration with Render and Vercel.
+Render and Vercel | Render hosts the Python backend and webhook endpoints, while Vercel deploys the static frontend and supports direct navigation to application screens.
+Figma and Chromium | Figma provides the design reference for the user interface, while Chromium is used to test responsiveness, visual consistency, and application interactions.
+pytest and Node.js Test Runner | pytest tests backend APIs, salary-splitting logic, and ledger operations. Node.js's built-in test runner tests frontend logic without requiring an additional testing framework.
