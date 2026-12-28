@@ -1,16 +1,30 @@
-# PaySplit
+PaySplit
 
-I built PaySplit to help employees split their salary between wallets and beneficiaries. The app shows where each payment went and how much is left.
+PaySplit is a salary management application that helps employees distribute their salaries across multiple wallets and beneficiaries.
 
-[Open PaySplit](https://paysplit-beryl.vercel.app) · [Admin sign-in](https://paysplit-beryl.vercel.app/admin) · [API readiness](https://paysplit-umj1.onrender.com/api/v1/ready)
+It provides visibility into how salary payments are allocated, tracks how much each beneficiary receives, and shows the remaining balance after each split.
 
-## How to access
+Open PaySplit · Admin Dashboard · API Readiness
 
-Create an account with your email and enter the verification code you receive. If you’d like to try the admin dashboard or run a test salary payment, reach out to me for access.
+Getting Started
+Accessing the Application
+Open PaySplit.
+Create an account using your email address.
+Enter the verification code sent to your email to complete authentication.
+Admin Access & Test Payments
 
-Flutterwave handles test salary collection. Beneficiary payouts are recorded in PaySplit’s ledger without sending money to an external bank account.
+Admin dashboard access and test salary payments are available upon request. Reach out to me if you'd like to explore the admin dashboard or test the salary payment flow.
 
-## Project docs
+Payment Processing
 
-- [Tool choices](TOOL_CHOICES.md)
-- [Backend setup](backend/README.md) and [frontend setup](frontend/README.md)
+PaySplit uses Flutterwave to handle test salary collection.
+
+Beneficiary allocations and payouts are recorded in PaySplit's internal ledger. No funds are transferred to external beneficiary bank accounts.
+
+Project Documentation
+
+Explore the documentation for setup instructions and technical decisions:
+
+Tool Choices – Overview of the tools and technologies used in the project.
+Backend Setup – Backend installation, configuration, and development instructions.
+Frontend Setup – Frontend installation, configuration, and development instructions.
