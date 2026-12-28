@@ -12,7 +12,6 @@ python3.12 -m venv .venv
 cp -n .env.example .env
 ```
 
-Set `DATABASE_URL` for your development database. Set `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY`, and `FRONTEND_ORIGINS` so the API can accept sign-ins from your frontend. Put the confirmed admin’s Supabase user UUID in `ADMIN_USER_IDS`. The deployment guide lists the Flutterwave Test Mode and Dojah sandbox settings. [Deployment guide](../STANDALONE_DEPLOYMENT_GUIDE.md)
 
 ```sh
 .venv/bin/alembic upgrade head

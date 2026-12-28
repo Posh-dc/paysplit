@@ -2,7 +2,7 @@
 
 I built PaySplit to help employees split their salary between wallets and beneficiaries. The app shows where each payment went and how much is left.
 
-[Open PaySplit]() · [Admin sign-in]() · [API readiness]()
+[Open PaySplit](https://paysplit-beryl.vercel.app) · [Admin sign-in](https://paysplit-beryl.vercel.app/admin) · [API readiness](https://paysplit-umj1.onrender.com/api/v1/ready)
 
 ## How to access
 
